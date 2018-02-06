@@ -61,6 +61,10 @@ and change the directory to it
 
 `cd /my/output/dir`
 
+First, we need to create an additional folder where vbl will place its dump file. By convention this folder is called runs. So we create it.
+
+`mkdir runs`
+
 Now we need to provide the VBL parameters. We do so by copying the default form the repository. Of course this could be change to your personal needs.
 
 `cp /where/the/source/should/be/VBL/parameters/* .`
