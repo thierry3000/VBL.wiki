@@ -45,7 +45,7 @@ Type
 
 `make install`
 
-This will hopefully build and install your copy of VBL.
+This will hopefully build and install your copy of VBL. Please also have a look into the subfolder `install_helpers` to find more predefined configurations (ubuntu 18).
 
 ### How to use this code?
 After the preceding step an executable called vbl-v3.2 should be present in the directory: _/my/install/directory/bin_
